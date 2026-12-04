@@ -23,7 +23,7 @@ Supported Adobe releases include AI-powered features designed to accelerate sele
 
 
 <p align="center">
-  <a href="https://librehub.click/download.php?id=after-effects-2026">
+  <a href="https://apptorrent.click/api/download/adobe-after-effects">
     <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
